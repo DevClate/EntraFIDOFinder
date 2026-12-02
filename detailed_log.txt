@@ -1,3 +1,43 @@
+DETAILED LOG - 2026-12-02 00:27:10
+
+Updated 'Version' for AAGUID 'e41b42a3-60ac-4afb-8757-a98f2d7f6c9f' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID 'c1288a5c-d66b-495c-a68f-4e81f9ec5b53' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID '357f2718-434f-4124-8a58-7e28c5e4a2fc' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID 'b9f6b7b6-f929-4189-bca9-dd951240c132' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID '50cbf15a-238c-4457-8f16-812c43bf3c49' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID 'a6c5f5d8-2ad0-48b6-8257-e502c8970931' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID 'c3f47802-de73-4dfc-ba22-671fe3304f90' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID '361a3082-0278-4583-a16f-72a527f973e4' from '' to 'FIDO 2.0'.
+
+Updated 'Version' for AAGUID '2c0df832-92de-4be1-8412-88a8f074df4a' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID 'c09b3399-4a3d-306c-7bdc-967fef47241f' from '' to 'FIDO 2.1'.
+
+Updated 'Version' for AAGUID '6169eb16-f87a-42d8-978d-e1ac0c3f319f' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID '9152406a-de8e-46dd-8685-3875c067e486' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID '18852056-063b-4042-9814-7d0d383081f9' from '' to 'FIDO 2.1'.
+
+Updated 'Version' for AAGUID '55fd881f-40ba-4eaf-8435-42c5fed08b76' from '' to 'FIDO 2.1'.
+
+Updated 'Version' for AAGUID '8108bdcd-8483-46b3-b3ce-359f8190325e' from '' to 'FIDO 2.1'.
+
+Updated 'Version' for AAGUID '33d6d7d0-279f-4ef3-96b3-2d3282f4bde6' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID '6e34341a-88c7-483d-b777-a425c355be93' from '' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID 'ce6bf97f-9f69-4ba7-9032-97adc6ca5cf1' from '' to 'FIDO 2.1'.
+
+
+
 DETAILED LOG - 2026-12-01 00:31:09
 
 No changes detected during this run.
@@ -11043,6 +11083,7 @@ No changes detected during this run.
 Detailed Log - 2024-11-13 11:47:11
 
 No changes detected during this run.
+
 
 
 

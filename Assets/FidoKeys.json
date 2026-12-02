@@ -1,8 +1,4 @@
 {
-  "metadata": {
-    "databaseLastUpdated": "2026-12-01 04:06:07",
-    "databaseLastChecked": "2026-12-01 04:06:07"
-  },
   "keys": [
     {
       "Vendor": "ACS",
@@ -3762,7 +3758,7 @@
       "USB": "❌",
       "NFC": "❌",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -3911,7 +3907,7 @@
       "USB": "❌",
       "NFC": "❌",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -4037,7 +4033,7 @@
       "USB": "❌",
       "NFC": "❌",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -4159,7 +4155,7 @@
       "USB": "✅",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -4584,7 +4580,7 @@
       "USB": "✅",
       "NFC": "❌",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -5029,7 +5025,7 @@
       "USB": "❌",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -5371,7 +5367,7 @@
       "USB": "❌",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -6008,7 +6004,7 @@
       "USB": "❌",
       "NFC": "❌",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.0",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -8108,7 +8104,7 @@
       "USB": "❌",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -15323,7 +15319,7 @@
       "USB": "❌",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -21096,7 +21092,7 @@
       "USB": "✅",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -21407,7 +21403,7 @@
       "USB": "❌",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -21974,7 +21970,7 @@
       "USB": "❌",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -22115,7 +22111,7 @@
       "USB": "❌",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -23266,7 +23262,7 @@
       "USB": "❌",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -26036,7 +26032,7 @@
       "USB": "✅",
       "NFC": "❌",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -29349,7 +29345,7 @@
       "USB": "✅",
       "NFC": "❌",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -42172,7 +42168,7 @@
       "USB": "✅",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -43925,5 +43921,9 @@
       ],
       "timeOfLastStatusChange": "2025-03-06"
     }
-  ]
+  ],
+  "metadata": {
+    "databaseLastUpdated": "2026-12-02 00:27:10",
+    "databaseLastChecked": "2026-12-02 00:27:10"
+  }
 }
