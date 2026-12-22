@@ -1,3 +1,23 @@
+# Merge Log - 2026-12-22 00:12:23
+
+Vendor 'SafeNet' for description 'SafeNet IDPrime CL FIDO2.1 - Desfire EV3C Enterprise Extended' has become valid.
+
+Vendor 'IDEMIA' for description 'IDEMIA Cosmo FIDO R2 USB-C FIPS E' has become valid.
+
+Vendor '' for description 'PalmFaith Scout FIDO2 Authenticator' has become invalid.
+
+
+# Merge Log - 2026-12-22 00:12:22
+
+Added new entry for AAGUID '0b4f3699-4016-4fa5-8e32-9948e0dce59c' with description 'SafeNet IDPrime CL FIDO2.1 - Desfire EV3C Enterprise Extended' and vendor 'SafeNet'.
+
+Added new entry for AAGUID '23485084-2d0d-49e1-9b7d-b1a63cd8c891' with description 'IDEMIA Cosmo FIDO R2 USB-C FIPS E' and vendor 'IDEMIA'.
+
+Invalid vendor detected for AAGUID 'efa165bc-fa36-4b4d-90e8-f8caeb88602c' with description 'PalmFaith Scout FIDO2 Authenticator'. Vendor '' is not in the list of valid vendors.
+
+Updated 'Description' for AAGUID '99ed6c29-4573-4847-816d-78ad8f1c75ef' from 'VeroCard FIDO2 Authenticator' to 'Keyek FIDO2 Authenticator'.
+
+
 # Merge Log - 2026-11-20 00:12:29
 
 
