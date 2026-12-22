@@ -1,3 +1,20 @@
+# Merge Log - 2026-12-22 00:19:30
+
+Vendor set for AAGUID '23485084-2d0d-49e1-9b7d-b1a63cd8c891': '' to 'IDEMIA' (derived from description).
+
+Added new entry for AAGUID '23485084-2d0d-49e1-9b7d-b1a63cd8c891' with description 'IDEMIA Cosmo FIDO R2 USB-C FIPS E' and vendor 'IDEMIA'.
+
+Failed to derive valid vendor for AAGUID 'efa165bc-fa36-4b4d-90e8-f8caeb88602c' with description 'PalmFaith Scout FIDO2 Authenticator'. Vendor field was empty.
+
+Set vendor name for invalid AAGUID 'efa165bc-fa36-4b4d-90e8-f8caeb88602c' to 'Unknown'.
+
+Vendor set for AAGUID '0b4f3699-4016-4fa5-8e32-9948e0dce59c': '' to 'SafeNet' (derived from description).
+
+Added new entry for AAGUID '0b4f3699-4016-4fa5-8e32-9948e0dce59c' with description 'SafeNet IDPrime CL FIDO2.1 - Desfire EV3C Enterprise Extended' and vendor 'SafeNet'.
+
+Updated 'Description' for AAGUID '99ed6c29-4573-4847-816d-78ad8f1c75ef' from 'VeroCard FIDO2 Authenticator' to 'Keyek FIDO2 Authenticator'.
+
+
 # Merge Log - 2026-12-02 00:27:10
 
 Updated 'Version' for AAGUID 'e41b42a3-60ac-4afb-8757-a98f2d7f6c9f' from '' to 'FIDO 2.1 PRE'.
