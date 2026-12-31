@@ -1,4 +1,8 @@
 {
+  "metadata": {
+    "databaseLastChecked": "2026-12-31 00:19:43",
+    "databaseLastUpdated": "2026-12-22 00:19:30"
+  },
   "keys": [
     {
       "Vendor": "ACS",
@@ -43963,9 +43967,5 @@
       ],
       "timeOfLastStatusChange": "2025-03-06"
     }
-  ],
-  "metadata": {
-    "databaseLastUpdated": "2026-12-22 00:19:30",
-    "databaseLastChecked": "2026-12-30 00:19:42"
-  }
+  ]
 }
