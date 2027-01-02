@@ -1,3 +1,14 @@
+# Merge Log - 2027-01-02 00:17:46
+
+Updated 'Version' for AAGUID '23485084-2d0d-49e1-9b7d-b1a63cd8c891' from '' to 'FIDO 2.1'.
+
+Updated 'Version' for AAGUID 'efa165bc-fa36-4b4d-90e8-f8caeb88602c' from '' to 'U2F V2'.
+
+Updated 'Version' for AAGUID '69700f79-d1fb-472e-bd9b-a3a3b9a9eda0' from 'FIDO 2.1' to 'FIDO 2.1 PRE'.
+
+Updated 'Version' for AAGUID '0b4f3699-4016-4fa5-8e32-9948e0dce59c' from '' to 'FIDO 2.1 PRE'.
+
+
 # Merge Log - 2026-12-22 00:19:30
 
 Vendor set for AAGUID '23485084-2d0d-49e1-9b7d-b1a63cd8c891': '' to 'IDEMIA' (derived from description).

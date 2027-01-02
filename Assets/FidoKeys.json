@@ -1,8 +1,4 @@
 {
-  "metadata": {
-    "databaseLastUpdated": "2027-01-01 04:04:10",
-    "databaseLastChecked": "2027-01-01 04:04:10"
-  },
   "keys": [
     {
       "Vendor": "ACS",
@@ -14715,7 +14711,7 @@
       "USB": "✅",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -20290,7 +20286,7 @@
       "USB": "❌",
       "NFC": "❌",
       "BLE": "✅",
-      "Version": "FIDO 2.1",
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "metadataStatement": {
         "legalHeader": "Submission of this statement and retrieval and use of this statement indicates acceptance of the appropriate agreement located at https://fidoalliance.org/metadata/metadata-legal-terms/.",
@@ -20924,7 +20920,7 @@
       "USB": "❌",
       "NFC": "✅",
       "BLE": "❌",
-      "Version": null,
+      "Version": "FIDO 2.1 PRE",
       "ValidVendor": "Yes",
       "statusReports": [
         {
@@ -28360,7 +28356,7 @@
       "USB": "✅",
       "NFC": "❌",
       "BLE": "❌",
-      "Version": null,
+      "Version": "U2F V2",
       "ValidVendor": "No",
       "statusReports": [
         {
@@ -44499,5 +44495,9 @@
       ],
       "timeOfLastStatusChange": "2025-03-06"
     }
-  ]
+  ],
+  "metadata": {
+    "databaseLastChecked": "2027-01-02 00:17:46",
+    "databaseLastUpdated": "2027-01-02 00:17:46"
+  }
 }
